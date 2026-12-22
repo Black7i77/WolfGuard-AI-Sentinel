@@ -1,0 +1,3 @@
+2e878d8961e6765f10f8ccf0284da3afeb140637c3dbde762a638442fd8def4b  WolfGuard-AI-Sentinel-v1.1.0-Source.zip
+e4705fe717a4ce90754f587bd9a5f6a714f99a6dd72061f3f9c6ad1da77a32e8  WolfGuard-AI-Sentinel-v1.1.0.apk
+1709d56c526270da6305c8ef37ccab29c76b1e02849de6a36660f091ec0e4e44  WolfGuard-Installer.zip

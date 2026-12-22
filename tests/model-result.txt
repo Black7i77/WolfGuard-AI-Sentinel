@@ -1,0 +1,6 @@
+Flagged intervals   ·   1
+Last signal   ·   New relays rose to 50.0/s (usual 2.0/s)
+Flagged intervals   ·   1
+Last signal   ·   Blocked attempts rose to 50.0/s (usual 0.0/s)
+Flagged intervals   ·   1
+Last signal   ·   Setup failures rose to 50.0/s (usual 0.0/s)

@@ -1,0 +1,7 @@
+MODE drop 0,1,0
+
+MODE tcp/23,udp/443 0,1,0
+09:49:40   UDP  443   Port rule
+MODE drop 0,1,0
+
+JNI PASSED

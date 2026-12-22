@@ -1,0 +1,19 @@
+MODE drop 0,1,0
+	No setup failures recorded.
+
+Route retries   0
+Sockets recovered   0
+
+MODE tcp/23,udp/443 0,1,0
+04:27:07   UDP  443   Port rule	No setup failures recorded.
+
+Route retries   0
+Sockets recovered   0
+
+MODE drop 0,1,0
+	No setup failures recorded.
+
+Route retries   0
+Sockets recovered   0
+
+JNI PASSED
