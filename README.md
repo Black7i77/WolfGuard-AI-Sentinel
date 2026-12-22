@@ -1,3 +1,5 @@
+![WolfGuard AI Sentinel banner artwork with a cyan wolf and shield](docs/wolfguard.png)
+
 # WolfGuard AI Sentinel 1.1.0
 
 **[Download the Android APK](https://github.com/Black7i77/WolfGuard-AI-Sentinel/releases/download/v1.1.0/WolfGuard-AI-Sentinel-v1.1.0.apk)** · [Installer ZIP, source bundle and checksums](https://github.com/Black7i77/WolfGuard-AI-Sentinel/releases/tag/v1.1.0)
@@ -16,7 +18,7 @@ This is a statistical anomaly detector. Updates, browsing and poor reception can
 
 ## Build notes
 
-This preview uses the two unmodified libsentinel.so binaries from the existing WolfGuard Sentinel 1.0.0 APK. Their matching source tree is included under engine. Run bash build.sh to compile from source with the tools listed below. To reuse binaries from the release source ZIP, extract its out/lib folder into this checkout. on Linux, run sha256sum -c native.sha256 and set SKIP_NATIVE=1 before building. The original Java namespace is retained for JNI. The older test records in tests/previous-* refer only to earlier builds.
+This preview uses the two unmodified libsentinel.so binaries from the existing WolfGuard Sentinel 1.0.0 APK. Their matching source tree is included under engine. Run bash build.sh to compile from source with the tools listed below. To reuse binaries from the release source ZIP, extract its out/lib folder into this checkout. On Linux, run sha256sum -c native.sha256 and set SKIP_NATIVE=1 before building. The original Java namespace is retained for JNI. The older test records in tests/previous-* refer only to earlier builds.
 
 ## Check the firewall
 
@@ -83,3 +85,9 @@ unset STOREPASS
 ```
 
 Output is out/Sentinel.apk. The signing key is private and excluded from this archive.
+
+## Licence
+
+The [WolfGuard-AI-Sentinel Non-Commercial Licence 1.0](LICENSE) covers original code and documentation. You may use, modify and share covered material free of charge for non-commercial personal or educational purposes under its terms. Commercial use requires prior written permission.
+
+The licence excludes pre-existing binaries and releases, artwork, branding, models and third-party material. See [third-party notices](assets/NOTICES.txt).
